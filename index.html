@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Currency Converter</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="app">
+    <h1>Convert money</h1>
+
+    <section class="card" aria-label="Converter">
+      <div class="row">
+        <label for="amount">Amount</label>
+        <div class="field">
+          <input id="amount" type="number" inputmode="decimal" min="0" step="any" value="100">
+          <select id="from" aria-label="From currency"></select>
+        </div>
+      </div>
+
+      <button id="swap" type="button" aria-label="Swap currencies">⇅</button>
+
+      <div class="row">
+        <label for="result">Converted</label>
+        <div class="field">
+          <input id="result" type="text" readonly>
+          <select id="to" aria-label="To currency"></select>
+        </div>
+      </div>
+
+      <p id="rate" class="rate" aria-live="polite"></p>
+      <p id="error" class="error" role="alert" hidden></p>
+    </section>
+
+    <section class="history" aria-label="Recent conversions">
+      <div class="history-head">
+        <h2>Recent</h2>
+        <button id="clear" type="button">Clear history</button>
+      </div>
+      <ul id="history"></ul>
+    </section>
+
+    <footer>Rates from <a href="https://frankfurter.dev" target="_blank" rel="noopener">Frankfurter</a> (European Central Bank data). Updated on working days.</footer>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
