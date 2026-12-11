@@ -1,171 +1,310 @@
+<!-- ================= HERO SECTION ================= -->
 
-\# 💱 Currency Converter\
-\
-\### 🌍 Convert Currencies Instantly with Live Exchange Rates\
-\
-A modern, responsive, and lightweight \*\*Currency Converter Web Application\*\* that allows users to convert between approximately 30 international currencies using the free [Frankfurter API]\(https\://frankfurter.dev/).\
-\
-Built using \*\*HTML5, CSS3, and JavaScript\*\*, this application provides a fast, simple, and user-friendly experience without requiring external libraries, dependencies, or API keys.\
-\
-\---\
-\
-\## ✨ Features\
-\
-\- 🌐 \*\*Live Exchange Rates\*\* – Fetches the latest available exchange rates using the Frankfurter API.\
-\- ⚡ \*\*Instant Conversion\*\* – Automatically converts currencies as users type.\
-\- 🔄 \*\*Currency Swap\*\* – Easily switch between source and target currencies.\
-\- 💾 \*\*Conversion History\*\* – Saves recent conversions using browser LocalStorage.\
-\- 🌙 \*\*Dark & Light Mode\*\* – Supports comfortable viewing in different themes.\
-\- 📱 \*\*Responsive Design\*\* – Works smoothly on desktops, tablets, and mobile devices.\
-\- ⚠️ \*\*Error Handling\*\* – Displays useful messages for invalid inputs and network failures.\
-\- 🔑 \*\*No API Key Required\*\* – Uses a free exchange-rate API without authentication.\
-\- 🚀 \*\*Lightweight & Fast\*\* – No frameworks or additional dependencies required.\
-\
-\---\
-\
-\## 🛠️ Technologies Used\
-\
-\| Technology | Purpose |\
-\|---|---|\
-\| HTML5 | Web page structure |\
-\| CSS3 | Styling and responsive design |\
-\| JavaScript | Conversion logic and API integration |\
-\| Frankfurter API | Exchange-rate data |\
-\| LocalStorage | Saving conversion history |\
-\
-\---\
-\
-\## 📂 Project Structure\
-\
-\`\`\`text\
-currency-converter/\
-│\
-├── index.html\
-│\
-├── css/\
-│   └── style.css\
-│\
-├── js/\
-│   └── app.js\
-│\
-└── README.md\
-\`\`\`\
-\
-\---\
-\
-\## 🚀 Getting Started\
-\
-Follow these steps to run the project locally.\
-\
-\### 1. Clone the Repository\
-\
-\`\`\`bash\
-git clone https\://github.com/shabhareesh07/currency-converter.git\
-\`\`\`\
-\
-\### 2. Navigate to the Project Folder\
-\
-\`\`\`bash\
-cd currency-converter\
-\`\`\`\
-\
-\### 3. Run the Application\
-\
-\*\*Option 1: Open Directly\*\*\
-\
-Open the \`index.html\` file in your preferred web browser.\
-\
-\*\*Option 2: Using Python Local Server\*\*\
-\
-\`\`\`bash\
-python -m http.server 8000\
-\`\`\`\
-\
-Open your browser and visit:\
-\
-\`\`\`text\
-http\://localhost:8000\
-\`\`\`\
-\
-\---\
-\
-\## 🔗 API Integration\
-\
-This project uses the \*\*Frankfurter API\*\* to retrieve exchange-rate information.\
-\
-\*\*API Documentation:\*\* https\://frankfurter.dev/\
-\
-Example API endpoint:\
-\
-\`\`\`text\
-https\://api.frankfurter.dev/v1/latest?base=USD&symbols=INR\
-\`\`\`\
-\
-\### Example Conversion\
-\
-\| Input | Output |\
-\|---|---|\
-\| From | USD (US Dollar) |\
-\| To | INR (Indian Rupee) |\
-\| Amount | 100 USD |\
-\| Result | Calculated using the latest available exchange rate |\
-\
-\*\*Note:\*\* Exchange rates are based on the latest data published by the API and may not represent real-time market trading prices.\
-\
-\---\
-\
-\## 📸 Application Screenshots\
-\
-Add your application screenshots here.\
-\
-\`\`\`markdown\
-![Currency Converter]\(screenshots/homepage.png)\
-\`\`\`\
-\
-You can include screenshots of:\
-\
-\- Main currency converter interface\
-\- Dark mode interface\
-\- Recent conversion history\
-\
-\---\
-\
-\## 🔮 Future Enhancements\
-\
-\- 📊 Historical exchange-rate charts.\
-\- ⭐ Favourite currency pairs.\
-\- 📲 Progressive Web App (PWA) support.\
-\- 📈 Multiple currency comparison.\
-\- 📋 Copy conversion results.\
-\- 🔔 Exchange-rate alerts.\
-\
-\---\
-\
-\## 🎯 Project Objective\
-\
-The main objective of this project is to develop a simple and efficient currency conversion application that helps users calculate international currency values using publicly available exchange-rate data.\
-\
-This project demonstrates practical knowledge of frontend development, JavaScript programming, REST API integration, asynchronous operations, browser storage, and responsive web design.\
-\
-\---\
-\
-\## 👨‍💻 Author\
-\
-\*\*Shabhareesh D\*\*\
-\
-\- GitHub: [@shabhareesh07]\(https\://github.com/shabhareesh07)\
-\
-\---\
-\
-\## 📜 License\
-\
-This project is open-source and available for educational and personal use.\
-\
-\---\
-\
-\## ⭐ Show Your Support\
-\
-If you find this project useful, please consider giving this repository a \*\*Star ⭐\*\* on GitHub!\
-\
-\*\*Made with ❤️ using HTML, CSS & JavaScript.\*\*\
+<div align="center">
 
+# 💱 CURRENCY CONVERTER
+
+### 🌍 Smart • Fast • Reliable Currency Conversion
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Convert+Currencies+Instantly;Explore+International+Exchange+Rates;Built+with+HTML%2C+CSS+%26+JavaScript;Powered+by+Frankfurter+API" alt="Typing SVG" />
+
+<br/>
+
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/API-Frankfurter-36BCF7?style=for-the-badge" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Responsive-Yes-success?style=flat-square" />
+  <img src="https://img.shields.io/badge/API_Key-Not_Required-brightgreen?style=flat-square" />
+  <img src="https://img.shields.io/badge/Dependencies-None-blue?style=flat-square" />
+</p>
+
+**A modern currency conversion experience with exchange-rate data, instant calculations and a clean responsive interface.**
+
+</div>
+
+---
+
+## 📌 About The Project
+
+**Currency Converter** is a lightweight and user-friendly web application designed to convert international currencies using the free [Frankfurter Exchange Rate API](https://frankfurter.dev/).
+
+The application provides an intuitive interface where users can select currencies, enter an amount, instantly calculate conversions, and view their recent conversion history.
+
+It is developed using pure HTML, CSS, and JavaScript without requiring any frameworks or third-party dependencies.
+
+### 🎯 Project Highlights
+
+- 🌐 Exchange rates from a public currency API.
+- ⚡ Instant currency conversion.
+- 🔄 One-click currency swapping.
+- 💾 Browser-based conversion history.
+- 🌙 Dark and Light theme support.
+- 📱 Fully responsive user interface.
+
+---
+
+## ✨ Key Features
+
+<table>
+<tr>
+<td width="50%">
+
+### 🌍 Exchange Rates
+Fetches the latest available exchange-rate data from Frankfurter API.
+
+</td>
+<td width="50%">
+
+### ⚡ Instant Conversion
+Calculates converted amounts as users enter values.
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### 🔄 Currency Swap
+Quickly switches the source and destination currencies.
+
+</td>
+<td width="50%">
+
+### 💾 Conversion History
+Stores recent conversions using browser LocalStorage.
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### 🌙 Theme Switching
+Provides a convenient dark and light mode experience.
+
+</td>
+<td width="50%">
+
+### 📱 Responsive UI
+Adapts to desktop, tablet, and mobile screens.
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### ⚠️ Error Handling
+Handles invalid amounts and API/network errors.
+
+</td>
+<td width="50%">
+
+### 🚀 Lightweight
+No frameworks, package installations, or API keys.
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🖥️ Application Preview
+
+<div align="center">
+
+<!-- Replace this path with your actual screenshot -->
+
+<img src="screenshots/homepage.png" alt="Currency Converter Application Preview" width="85%" />
+
+**Clean interface • Simple navigation • Smooth conversion experience**
+
+</div>
+
+> 📸 Add your actual application screenshot inside a `screenshots` folder and name it `homepage.png`.
+
+---
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+| Technology | Implementation |
+|:---:|:---|
+| <img src="https://skillicons.dev/icons?i=html" width="35"/> HTML5 | Application structure |
+| <img src="https://skillicons.dev/icons?i=css" width="35"/> CSS3 | Styling and responsive layouts |
+| <img src="https://skillicons.dev/icons?i=javascript" width="35"/> JavaScript | Conversion logic and interactivity |
+| 🌐 REST API | Exchange-rate data retrieval |
+| 💾 LocalStorage | Conversion history persistence |
+
+</div>
+
+---
+
+## 📂 Project Structure
+
+```text
+currency-converter/
+│
+├── index.html
+│
+├── css/
+│   └── style.css
+│
+├── js/
+│   └── app.js
+│
+├── screenshots/
+│   └── homepage.png
+│
+└── README.md
+```
+
+---
+
+## ⚙️ How It Works
+
+```mermaid
+flowchart TD
+    A([Start Application]) --> B[Select Source Currency]
+    B --> C[Select Target Currency]
+    C --> D[Enter Amount]
+    D --> E[Fetch Exchange Rate API]
+    E --> F{API Response Successful?}
+    F -->|Yes| G[Calculate Converted Amount]
+    G --> H[Display Result]
+    H --> I[Save Conversion History]
+    F -->|No| J[Display Error Message]
+    I --> K([Finish])
+    J --> K
+```
+
+### 🔄 Conversion Formula
+
+```text
+Converted Amount = Input Amount × Exchange Rate
+```
+
+**Example:**
+
+```text
+Input Amount    : 100 USD
+Target Currency : INR
+Exchange Rate   : Retrieved from API
+
+Converted Value : 100 × Retrieved Rate
+```
+
+*The actual converted amount depends on the latest available published rate.*
+
+---
+
+## 🔗 API Integration
+
+This project uses the **Frankfurter API**, a free exchange-rate API that does not require an API key.
+
+**Official Website:** https://frankfurter.dev/
+
+**Example API Request:**
+
+```http
+GET https://api.frankfurter.dev/v1/latest?base=USD&symbols=INR
+```
+
+**API Documentation:** https://frankfurter.dev/v1/
+
+> Note: This project uses the v1 API endpoint. Version 1 is deprecated in favor of v2 but remains supported. Rates are reference rates published periodically, not live trading prices.
+
+---
+
+## 🚀 Installation & Setup
+
+### Step 1: Clone Repository
+
+```bash
+git clone https://github.com/shabhareesh07/currency-converter.git
+```
+
+### Step 2: Open Project Folder
+
+```bash
+cd currency-converter
+```
+
+### Step 3: Run Locally
+
+**Using Python:**
+
+```bash
+python -m http.server 8000
+```
+
+### Step 4: Open in Browser
+
+```text
+http://localhost:8000
+```
+
+Alternatively, open `index.html` directly in your browser.
+
+---
+
+## 🔮 Future Enhancements
+
+- [ ] 📊 Historical exchange-rate visualization.
+- [ ] ⭐ Favourite currency pairs.
+- [ ] 📱 Progressive Web App (PWA) support.
+- [ ] 📈 Multiple currency comparison.
+- [ ] 📋 Copy conversion results.
+- [ ] 🔔 Exchange-rate notifications.
+- [ ] 🌍 Expand supported currency options.
+
+---
+
+## 🎓 Learning Outcomes
+
+Through this project, I gained practical experience in:
+
+- Frontend web development.
+- JavaScript DOM manipulation.
+- REST API integration using Fetch.
+- Asynchronous programming.
+- Browser LocalStorage management.
+- Responsive web design.
+- Error handling and debugging.
+
+---
+
+## 👨‍💻 Developer
+
+<div align="center">
+
+### **SHABHAREESH D**
+
+Aspiring Software Developer | AIML Student
+
+<a href="https://github.com/shabhareesh07">
+  <img src="https://img.shields.io/badge/GitHub-shabhareesh07-181717?style=for-the-badge&logo=github" />
+</a>
+
+</div>
+
+---
+
+## ⭐ Show Your Support
+
+If you like this project, consider giving it a ⭐ on GitHub!
+
+Your support motivates me to build more projects and improve my development skills.
+
+<div align="center">
+
+### 💙 Built with HTML, CSS & JavaScript
+
+**Thanks for visiting my repository!**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=36BCF7&height=100&section=footer" width="100%" />
+
+</div></Writing
